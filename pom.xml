@@ -31,6 +31,10 @@
         <pinyin.version>0.4.0</pinyin.version>
         <nlp-chaizi.version>1.1.0</nlp-chaizi.version>
 
+        <!--============================== CHART ==============================-->
+        <jfreechart.version>1.5.3</jfreechart.version>
+        <jfreesvg.version>3.4</jfreesvg.version>
+
         <!--============================== OTHER ==============================-->
         <junit.version>4.13.1</junit.version>
         <apiguardian-api.version>1.0.0</apiguardian-api.version>
@@ -71,6 +75,20 @@
                 <version>${apiguardian-api.version}</version>
                 <optional>true</optional>
             </dependency>
+
+            <!--============================== CHART ==============================-->
+            <dependency>
+                <groupId>org.jfree</groupId>
+                <artifactId>jfreechart</artifactId>
+                <version>${jfreechart.version}</version>
+                <optional>true</optional>
+            </dependency>
+            <dependency>
+                <groupId>org.jfree</groupId>
+                <artifactId>jfreesvg</artifactId>
+                <version>${jfreesvg.version}</version>
+                <optional>true</optional>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 
@@ -101,6 +119,16 @@
         <dependency>
             <groupId>org.apiguardian</groupId>
             <artifactId>apiguardian-api</artifactId>
+        </dependency>
+
+        <!--============================== CHART ==============================-->
+        <dependency>
+            <groupId>org.jfree</groupId>
+            <artifactId>jfreechart</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.jfree</groupId>
+            <artifactId>jfreesvg</artifactId>
         </dependency>
     </dependencies>
 

@@ -241,6 +241,74 @@ public final class HanziSimilarBs {
         return this;
     }
 
+    public double bihuashuRate() {
+        return bihuashuRate;
+    }
+
+    public IHanziData<Integer> bihuashuData() {
+        return bihuashuData;
+    }
+
+    public IHanziSimilar bihuashuSimilar() {
+        return bihuashuSimilar;
+    }
+
+    public double jiegouRate() {
+        return jiegouRate;
+    }
+
+    public IHanziData<String> jiegouData() {
+        return jiegouData;
+    }
+
+    public IHanziSimilar jiegouSimilar() {
+        return jiegouSimilar;
+    }
+
+    public double bushouRate() {
+        return bushouRate;
+    }
+
+    public IHanziData<String> bushouData() {
+        return bushouData;
+    }
+
+    public IHanziSimilar bushouSimilar() {
+        return bushouSimilar;
+    }
+
+    public double sijiaoRate() {
+        return sijiaoRate;
+    }
+
+    public IHanziData<String> sijiaoData() {
+        return sijiaoData;
+    }
+
+    public IHanziSimilar sijiaoSimilar() {
+        return sijiaoSimilar;
+    }
+
+    public double pinyinRate() {
+        return pinyinRate;
+    }
+
+    public IHanziSimilar pinyinSimilar() {
+        return pinyinSimilar;
+    }
+
+    public double chaiziRate() {
+        return chaiziRate;
+    }
+
+    public IHanziSimilar chaiziSimilar() {
+        return chaiziSimilar;
+    }
+
+    public IHanziData<Double> userDefineData() {
+        return userDefineData;
+    }
+
     public HanziSimilarBs init() {
         this.context = buildContext();
         return this;
